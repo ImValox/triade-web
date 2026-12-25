@@ -89,7 +89,7 @@ p { margin: 0; text-wrap: pretty; }
 .short p { margin: 0; font-size: 20px; }
 .mail { display: inline-flex; align-items: center; min-height: 58px; padding: 0 24px; border-radius: 20px; background: var(--run); color: var(--navy); font-weight: 700; text-decoration: none; margin: 8px 0 6px; }
 details { border-radius: 18px; background: var(--line); margin-bottom: var(--gap); }
-summary { cursor: pointer; padding: 18px 22px; font-weight: 700; list-style-position: outside; border-radius: 18px; }
+summary { cursor: pointer; padding: 18px 22px; font-weight: 700; list-style-position: inside; border-radius: 18px; }
 details p { padding: 0 22px 20px; margin: 0; }
 
 footer { border-top: 0; background: var(--line); }
